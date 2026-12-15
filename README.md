@@ -5,6 +5,14 @@
 A bar pill for windows you have parked: minimized windows, and windows on Hyprland
 special workspaces. It takes no space when nothing is parked.
 
+## Screenshots
+
+<img src="assets/screenshots/drawer.png" alt="The Cornerstone Parked drawer listing two minimised windows" width="350">
+
+The drawer with two minimised windows.
+
+Taken on the author's Omarchy desktop with real data.
+
 ## What it does
 
 - **Bar pill**: hidden when nothing is parked. When something is, it shows a count
