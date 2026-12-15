@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "Kush Beaver Productionz",
   "license": "MIT",
-  "description": "Auto-hiding bar pill showing minimized windows and Hyprland special workspaces (like special:minimized and special:classifiedbench) with one-click restore or close.",
+  "description": "Auto-hiding bar pill showing minimized windows and Hyprland special workspaces (like special:minimized and special:bench) with one-click restore or close.",
   "kinds": [
     "service",
     "bar-widget"
