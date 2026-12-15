@@ -15,4 +15,10 @@ assert.equal(parsed[0].address, "0x3")    // minimized sorted first
 assert.equal(parsed[1].spaceLabel, "classifiedbench")
 assert.equal(P.parseParked("{"), null)
 
+// Internal helper workspaces are never listed
+const hidden = P.parseParked(JSON.stringify([
+  { address: "0x9", workspace: { name: "special:wispr-hidden" }, class: "helper", title: "helper", focusHistoryID: 3 }
+]))
+assert.deepEqual(hidden, [])
+
 console.log("PASS cornerstone.parked unit tests")

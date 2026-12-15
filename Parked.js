@@ -1,5 +1,9 @@
 // Pure parsing & formatting helpers for Cornerstone Parked.
 
+// Special workspaces that are internal helpers, not windows you parked. They
+// are never listed, even when they hold windows.
+var HIDDEN_WORKSPACES = ["special:wispr-hidden"]
+
 function spaceLabel(wsName) {
   var s = String(wsName || "")
   if (s === "special:minimized") return "Minimized"
@@ -35,6 +39,7 @@ function parseParked(text) {
     var w = list[i]
     var ws = w && w.workspace ? String(w.workspace.name || "") : ""
     if (ws.indexOf("special:") !== 0) continue
+    if (HIDDEN_WORKSPACES.indexOf(ws) !== -1) continue
     var addr = String(w.address || "")
     if (!/^0x[0-9a-fA-F]+$/.test(addr)) continue
     out.push({
