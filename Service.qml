@@ -6,7 +6,7 @@ import "Parked.js" as Parked
 
 // Single session-wide service for Cornerstone Parked: watches Hyprland events
 // (zero idle polling) to track windows parked in `special:*` workspaces
-// (special:minimized, special:classifiedbench, etc.) and restores or closes them.
+// (special:minimized, special:bench, etc.) and restores or closes them.
 Item {
   id: service
 
