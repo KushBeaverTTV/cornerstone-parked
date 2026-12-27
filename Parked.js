@@ -35,6 +35,7 @@ function parseParked(text) {
     var w = list[i]
     var ws = w && w.workspace ? String(w.workspace.name || "") : ""
     if (ws.indexOf("special:") !== 0) continue
+    if (ws === "special:wispr-hidden") continue
     var addr = String(w.address || "")
     if (!/^0x[0-9a-fA-F]+$/.test(addr)) continue
     out.push({
